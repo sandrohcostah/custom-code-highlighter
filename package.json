@@ -1,0 +1,58 @@
+{
+  "name": "custom-code-highlighter",
+  "displayName": "Custom Code Highlighter",
+  "description": "Destaca palavras, textos ou expressoes configuraveis com cores de fundo no editor do VS Code.",
+  "version": "1.0.0",
+  "publisher": "sandro",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Custom Code Highlighter",
+      "properties": {
+        "customCodeHighlighter.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ativa ou desativa todos os destaques."
+        },
+        "customCodeHighlighter.rules": {
+          "type": "array",
+          "default": [
+            
+          ],
+          "description": "Regras de destaque de palavras, textos ou expressoes regulares.",
+          "items": {
+            "type": "object",
+            "required": ["text"],
+            "properties": {
+              "text": { "type": "string", "description": "Texto ou expressao a localizar." },
+              "backgroundColor": { "type": "string", "default": "#007ACC" },
+              "color": { "type": "string", "default": "#FFFFFF" },
+              "fontWeight": { "type": "string", "enum": ["normal", "bold"], "default": "bold" },
+              "fontStyle": { "type": "string", "enum": ["normal", "italic"], "default": "normal" },
+              "textDecoration": { "type": "string", "default": "none" },
+              "border": { "type": "string", "default": "none" },
+              "borderRadius": { "type": "string", "default": "3px" },
+              "wholeWord": { "type": "boolean", "default": true },
+              "caseSensitive": { "type": "boolean", "default": true },
+              "isRegex": { "type": "boolean", "default": false },
+              "languages": {
+                "type": "array",
+                "items": { "type": "string" },
+                "default": []
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --check extension.js"
+  }
+}
