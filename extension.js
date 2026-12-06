@@ -36,7 +36,7 @@ function buildRules() {
       const regex = new RegExp(source, flags);
 
       const decoration = vscode.window.createTextEditorDecorationType({
-        backgroundColor: rule.backgroundColor || '#007ACC',
+        backgroundColor: rule.backgroundColor || 'transparent',
         color: rule.color || '#FFFFFF',
         fontWeight: rule.fontWeight || 'bold',
         fontStyle: rule.fontStyle || 'normal',

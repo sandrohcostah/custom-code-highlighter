@@ -16,6 +16,7 @@ Extensao do VS Code para destacar palavras, textos e expressoes configuraveis us
   "customCodeHighlighter.enabled": true,
   "customCodeHighlighter.rules": [
     {
+      // Deixa comando import com fundo azul e letras brancas
       "text": "import",
       "backgroundColor": "#007ACC",
       "color": "#FFFFFF",
@@ -25,6 +26,7 @@ Extensao do VS Code para destacar palavras, textos e expressoes configuraveis us
       "languages": ["python"]
     },
     {
+      // Deixa comentários python com fundo azul e letras brancas
       "text": "#.*",
       "backgroundColor": "#007ACC",
       "color": "#FFFFFF",
@@ -34,6 +36,7 @@ Extensao do VS Code para destacar palavras, textos e expressoes configuraveis us
       "languages": ["python"]
     },
     {
+      // Deixa TODO com fundo amarelo e letras pretas
       "text": "TODO",
       "backgroundColor": "#FFD700",
       "color": "#000000",
@@ -42,6 +45,7 @@ Extensao do VS Code para destacar palavras, textos e expressoes configuraveis us
       "languages": []
     },
     {
+      // Deixa LEFT e JOIN com fundo roxo e letras brancas
       "text": "LEFT\\s+JOIN",
       "backgroundColor": "#6A1B9A",
       "color": "#FFFFFF",
@@ -54,3 +58,5 @@ Extensao do VS Code para destacar palavras, textos e expressoes configuraveis us
 ```
 
 Uma lista `languages` vazia aplica a regra a todas as linguagens. IDs comuns: `python`, `sql`, `javascript`, `json` e `plaintext`.
+
+Por padrao, o destaque fica sem plano de fundo. Para definir uma cor em uma regra, informe `backgroundColor`, por exemplo `"#007ACC"`.

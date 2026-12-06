@@ -3,7 +3,7 @@
   "displayName": "Custom Code Highlighter",
   "description": "Destaca palavras, textos ou expressoes configuraveis com cores de fundo no editor do VS Code.",
   "version": "1.0.0",
-  "publisher": "sandro",
+  "publisher": "SandrohCostah",
   "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
@@ -31,7 +31,7 @@
             "required": ["text"],
             "properties": {
               "text": { "type": "string", "description": "Texto ou expressao a localizar." },
-              "backgroundColor": { "type": "string", "default": "#007ACC" },
+              "backgroundColor": { "type": "string", "default": "transparent" },
               "color": { "type": "string", "default": "#FFFFFF" },
               "fontWeight": { "type": "string", "enum": ["normal", "bold"], "default": "bold" },
               "fontStyle": { "type": "string", "enum": ["normal", "italic"], "default": "normal" },
